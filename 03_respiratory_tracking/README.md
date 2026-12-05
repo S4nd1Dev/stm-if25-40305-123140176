@@ -5,7 +5,7 @@ IF25-40305 · Sistem Teknologi Multimedia · Individu · Week 12
 | | |
 |---|---|
 | **URL app** | https://s4nd1dev.github.io/stm-if25-40305-123140176/03_respiratory_tracking/ |
-| **Video demo** | LINK_VIDEO |
+| **Video demo** | https://youtu.be/FZruBccoiXE |
 | **Folder tugas** | https://github.com/S4nd1Dev/stm-if25-40305-123140176/tree/main/03_respiratory_tracking |
 | **Platform deploy** | GitHub Pages (HTTPS, tanpa login) |
 
